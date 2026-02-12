@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acirfa Technologies | AI & EV Solutions for Africa</title>
+    <meta name="description" content="Leading Africa's technological transformation through artificial intelligence and electric vehicle solutions. Building Africa's first billion-dollar tech company.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --acirfa-gold: #F59E0B;
+            --acirfa-charcoal: #4B4B4B;
+            --acirfa-dark: #1a1a1a;
+        }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth; 
+            color: var(--acirfa-charcoal);
+            overflow-x: hidden;
+        }
+        
+        .tech-font { font-family: 'Space Grotesk', sans-serif; }
+        .bg-gold { background-color: var(--acirfa-gold); }
+        .text-gold { color: var(--acirfa-gold); }
+        .border-gold { border-color: var(--acirfa-gold); }
+        
+        /* Enhanced hero pattern */
+        .hero-pattern {
+            background-color: #ffffff;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(245, 158, 11, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.05) 0%, transparent 50%),
+                radial-gradient(#f59e0b22 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 40px 40px;
+            position: relative;
+        }
+        
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Animated gradient border */
+        .gradient-border {
+            position: relative;
+            background: white;
+        }
+        
+        .gradient-border::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            padding: 2px;
+            background: linear-gradient(135deg, #F59E0B, #D97706, #F59E0B);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            animation: gradient-rotate 3s linear infinite;
+        }
+        
+        @keyframes gradient-rotate {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+        
+        /* Smooth animations */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        
+        /* Card hover effects */
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(245, 158, 11, 0.15);
+        }
+        
+        /* Section backgrounds */
+        .bg-dots {
+            background-image: radial-gradient(circle, rgba(75, 75, 75, 0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--acirfa-gold);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D97706;
+        }
+        
+        /* Number counter animation */
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+        
+        /* Mobile menu */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-lg z-50 border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 flex items-center justify-center border-2 border-gold rounded-xl bg-gradient-to-br from-orange-50 to-amber-50">
+                        <span class="text-xl font-bold text-gold"><img src="logo.png"/></span>
+                    </div>
+                    <span class="text-2xl font-bold tech-font tracking-tight">
+                        Acirfa <span class="text-gold">Technologies</span>
+                    </span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex gap-8 items-center font-medium">
+                    <a href="#home" class="hover:text-gold transition-colors">Home</a>
+                    <a href="#services" class="hover:text-gold transition-colors">Services</a>
+                    <a href="#sectors" class="hover:text-gold transition-colors">Sectors</a>
+                    <a href="#about" class="hover:text-gold transition-colors">About</a>
+                    <a href="#contact" class="px-6 py-2.5 bg-gold text-white rounded-lg hover:bg-orange-600 transition-all shadow-md hover:shadow-lg">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5" onclick="toggleMobileMenu()">
+                    <span class="w-6 h-0.5 bg-charcoal transition-all"></span>
+                    <span class="w-6 h-0.5 bg-charcoal transition-all"></span>
+                    <span class="w-6 h-0.5 bg-charcoal transition-all"></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu fixed top-0 right-0 w-full h-screen bg-white lg:hidden z-40 pt-20 px-6">
+            <div class="flex flex-col gap-6 text-lg font-medium">
+                <a href="#home" onclick="toggleMobileMenu()" class="hover:text-gold transition-colors py-2">Home</a>
+                <a href="#services" onclick="toggleMobileMenu()" class="hover:text-gold transition-colors py-2">Services</a>
+                <a href="#sectors" onclick="toggleMobileMenu()" class="hover:text-gold transition-colors py-2">Sectors</a>
+                <a href="#about" onclick="toggleMobileMenu()" class="hover:text-gold transition-colors py-2">About</a>
+                <a href="#contact" onclick="toggleMobileMenu()" class="px-6 py-3 bg-gold text-white rounded-lg hover:bg-orange-600 transition-all text-center">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-32 hero-pattern">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-5xl mx-auto">
+                <div class="fade-in-up inline-block px-4 py-1.5 mb-8 border-2 border-gold rounded-full text-sm font-bold tracking-widest uppercase bg-gradient-to-r from-orange-50 to-amber-50">
+                    🚀 Building Africa's Future
+                </div>
+                 <center><img src="logo.png" width="200" /></center>
+                
+                <h1 class="fade-in-up delay-100 text-5xl md:text-7xl lg:text-8xl font-bold mb-8 tech-font leading-tight">
+                    Pioneering Africa's <br>
+                    <span class="gradient-text">Technology Revolution</span>
+                </h1>
+                
+                <p class="fade-in-up delay-200 text-xl md:text-2xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+                    Driving Africa's technological transformation through 
+                    <span class="font-semibold text-charcoal">artificial intelligence</span>, 
+                    <span class="font-semibold text-charcoal">sustainable mobility</span>, and 
+                    <span class="font-semibold text-charcoal">secure digital infrastructure</span>.
+                </p>
+                
+                <div class="fade-in-up delay-300 flex flex-col sm:flex-row justify-center gap-5 mb-16">
+                    <a href="#contact" class="group px-10 py-5 bg-gold text-white rounded-xl text-lg font-bold hover:bg-orange-600 transform hover:-translate-y-1 transition-all shadow-lg hover:shadow-2xl">
+                        Launch Your Project
+                        <span class="inline-block ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </a>
+                    <a href="#about" class="px-10 py-5 bg-white border-2 border-gray-200 rounded-xl text-lg font-bold hover:border-gold hover:bg-orange-50 transition-all">
+                        Our Vision
+                    </a>
+                </div>
+                
+                <!-- Stats Bar -->
+                <div class="fade-in-up delay-400 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto pt-12 border-t border-gray-200">
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-gold mb-2 stat-number">$1B</div>
+                        <div class="text-sm text-gray-600 font-medium">Valuation Goal</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-gold mb-2 stat-number">4</div>
+                        <div class="text-sm text-gray-600 font-medium">Core Services</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-gold mb-2 stat-number">54</div>
+                        <div class="text-sm text-gray-600 font-medium">African Countries</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-gold mb-2">1st</div>
+                        <div class="text-sm text-gray-600 font-medium">First Mover</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gradient-to-b from-white to-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 tech-font">
+                    Transforming Africa Through <span class="text-gold">Technology</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We leverage global platforms while creating uniquely African innovations that solve complex challenges across the continent
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid lg:grid-cols-2 gap-10 mb-16">
+                <!-- AI Services Card -->
+                <div class="hover-lift gradient-border rounded-3xl p-10 bg-white shadow-xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-500 to-indigo-600 flex items-center justify-center text-3xl shadow-lg">
+                            🧠
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-gold uppercase tracking-wider">Division 01</div>
+                            <h3 class="text-3xl font-bold tech-font">Artificial Intelligence</h3>
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Delivering practical AI solutions that transform African businesses through data services, machine learning, and capacity building.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-purple-50 to-indigo-50 rounded-xl border border-purple-100">
+                            <div class="w-2 h-2 rounded-full bg-purple-500"></div>
+                            <span class="font-medium">AI Solutions Development</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-purple-50 to-indigo-50 rounded-xl border border-purple-100">
+                            <div class="w-2 h-2 rounded-full bg-purple-500"></div>
+                            <span class="font-medium">Data Services & Analytics</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-purple-50 to-indigo-50 rounded-xl border border-purple-100">
+                            <div class="w-2 h-2 rounded-full bg-purple-500"></div>
+                            <span class="font-medium">Machine Learning Models</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-purple-50 to-indigo-50 rounded-xl border border-purple-100">
+                            <div class="w-2 h-2 rounded-full bg-purple-500"></div>
+                            <span class="font-medium">AI Training & Consulting</span>
+                        </div>
+                    </div>
+                    
+                    <!--<a href="/cdn-cgi/l/email-protection#4b2a220b2a2822392d2a3f2e282365282426" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-purple-500 text-purple-600 font-bold rounded-xl hover:bg-purple-500 hover:text-white transition-all">
+                        Explore AI Services
+                        <span>→</span>
+                    </a>-->
+                </div>
+
+                <!-- EV Services Card -->
+                <div class="hover-lift gradient-border rounded-3xl p-10 bg-white shadow-xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center text-3xl shadow-lg">
+                            ⚡
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-gold uppercase tracking-wider">Division 02</div>
+                            <h3 class="text-3xl font-bold tech-font">Electric Vehicles</h3>
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Building Africa's comprehensive EV ecosystem with charging infrastructure, fleet solutions, and sustainable mobility services.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl border border-green-100">
+                            <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                            <span class="font-medium">Charging Infrastructure</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl border border-green-100">
+                            <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                            <span class="font-medium">Fleet Electrification</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl border border-green-100">
+                            <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                            <span class="font-medium">EV Sales & Leasing</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl border border-green-100">
+                            <div class="w-2 h-2 rounded-full bg-green-500"></div>
+                            <span class="font-medium">Energy Management</span>
+                        </div>
+                    </div>
+                    
+                    <!--<a href="/cdn-cgi/l/email-protection#e88d9ea8898b819a8e899c8d8b80c68b8785" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-green-500 text-green-600 font-bold rounded-xl hover:bg-green-500 hover:text-white transition-all">
+                        Explore EV Solutions
+                        <span>→</span>
+                    </a>-->
+                </div>
+
+                <!-- Cybersecurity Services Card -->
+                <div class="hover-lift gradient-border rounded-3xl p-10 bg-white shadow-xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-red-500 to-pink-600 flex items-center justify-center text-3xl shadow-lg">
+                            🔒
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-gold uppercase tracking-wider">Division 03</div>
+                            <h3 class="text-3xl font-bold tech-font">Cybersecurity</h3>
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Protecting Africa's digital infrastructure with enterprise-grade security solutions, threat intelligence, and compliance frameworks.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-red-50 to-pink-50 rounded-xl border border-red-100">
+                            <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                            <span class="font-medium">Threat Detection & Response</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-red-50 to-pink-50 rounded-xl border border-red-100">
+                            <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                            <span class="font-medium">Security Audits & Testing</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-red-50 to-pink-50 rounded-xl border border-red-100">
+                            <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                            <span class="font-medium">Compliance & Risk Management</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-red-50 to-pink-50 rounded-xl border border-red-100">
+                            <div class="w-2 h-2 rounded-full bg-red-500"></div>
+                            <span class="font-medium">Security Training & Awareness</span>
+                        </div>
+                    </div>
+                    
+                    <!--<a href="/cdn-cgi/l/email-protection#4e3d2b2d3b3c273a370e2f2d273c282f3a2b2d26602d2123" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-red-500 text-red-600 font-bold rounded-xl hover:bg-red-500 hover:text-white transition-all">
+                        Explore Security Services
+                        <span>→</span>
+                    </a>-->
+                </div>
+
+                <!-- Digital Asset Management Services Card -->
+                <div class="hover-lift gradient-border rounded-3xl p-10 bg-white shadow-xl">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center text-3xl shadow-lg">
+                            💎
+                        </div>
+                        <div>
+                            <div class="text-sm font-bold text-gold uppercase tracking-wider">Division 04</div>
+                            <h3 class="text-3xl font-bold tech-font">Digital Asset Management</h3>
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Streamlining digital content lifecycle management with intelligent systems for storage, organization, and distribution at scale.
+                    </p>
+                    
+                    <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl border border-blue-100">
+                            <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                            <span class="font-medium">Content Management Systems</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl border border-blue-100">
+                            <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                            <span class="font-medium">Media Library Solutions</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl border border-blue-100">
+                            <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                            <span class="font-medium">Workflow Automation</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl border border-blue-100">
+                            <div class="w-2 h-2 rounded-full bg-blue-500"></div>
+                            <span class="font-medium">Digital Rights Management</span>
+                        </div>
+                    </div>
+                    
+                    <!--<a href="/cdn-cgi/l/email-protection#b6d2dfd1dfc2d7daf6d7d5dfc4d0d7c2d3d5de98d5d9db" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-blue-500 text-blue-600 font-bold rounded-xl hover:bg-blue-500 hover:text-white transition-all">
+                        Explore DAM Solutions
+                        <span>→</span>
+                    </a>-->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Approach Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 tech-font">How We <span class="text-gold">Work</span></h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Combining strategic partnerships with global technology leaders and deep African market expertise
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-2xl hover:bg-orange-50 transition-all">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-amber-500 flex items-center justify-center text-4xl shadow-lg">
+                        🚀
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Rapid Scale</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Leveraging world-class platforms like AWS, Microsoft, and Google for exponential growth across African markets
+                    </p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl hover:bg-orange-50 transition-all">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-amber-500 flex items-center justify-center text-4xl shadow-lg">
+                        💡
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">African Innovation</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Creating solutions tailored to Africa's unique challenges, contexts, and opportunities
+                    </p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl hover:bg-orange-50 transition-all">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-br from-orange-400 to-amber-500 flex items-center justify-center text-4xl shadow-lg">
+                        🎯
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Real Impact</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Delivering measurable results for businesses, communities, and economies across the continent
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Sectors Section -->
+    <section id="sectors" class="py-24 bg-gray-50 bg-dots">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 tech-font">Industries We <span class="text-gold">Transform</span></h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Delivering AI and EV solutions across key sectors driving Africa's economy
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Agriculture -->
+                <div class="hover-lift bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-4xl mb-4">🌾</div>
+                    <h3 class="text-2xl font-bold mb-3">Agriculture</h3>
+                    <p class="text-gray-600 mb-4">Precision farming, crop prediction, supply chain optimization</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">AI</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">IoT</span>
+                    </div>
+                </div>
+
+                <!-- Financial Services -->
+                <div class="hover-lift bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-4xl mb-4">💰</div>
+                    <h3 class="text-2xl font-bold mb-3">Financial Services</h3>
+                    <p class="text-gray-600 mb-4">Credit scoring, fraud detection, mobile money analytics</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">AI</span>
+                        <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">ML</span>
+                    </div>
+                </div>
+
+                <!-- Healthcare -->
+                <div class="hover-lift bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-4xl mb-4">🏥</div>
+                    <h3 class="text-2xl font-bold mb-3">Healthcare</h3>
+                    <p class="text-gray-600 mb-4">Diagnostics, telemedicine, medical supply distribution</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">AI</span>
+                        <span class="px-3 py-1 bg-red-100 text-red-700 rounded-full text-xs font-medium">Health Tech</span>
+                    </div>
+                </div>
+
+                <!-- Public Sector -->
+                <div class="hover-lift bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-4xl mb-4">🏛️</div>
+                    <h3 class="text-2xl font-bold mb-3">Public Sector</h3>
+                    <p class="text-gray-600 mb-4">Digitization, service delivery, data analytics</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">AI</span>
+                        <span class="px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-xs font-medium">Gov Tech</span>
+                    </div>
+                </div>
+
+                <!-- Transportation -->
+                <div class="hover-lift bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-4xl mb-4">🚗</div>
+                    <h3 class="text-2xl font-bold mb-3">Transportation</h3>
+                    <p class="text-gray-600 mb-4">Fleet management, logistics, EV infrastructure</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">EV</span>
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-medium">Mobility</span>
+                    </div>
+                </div>
+
+                <!-- Retail & Commerce -->
+                <div class="hover-lift bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                    <div class="text-4xl mb-4">🛒</div>
+                    <h3 class="text-2xl font-bold mb-3">Retail & Commerce</h3>
+                    <p class="text-gray-600 mb-4">Customer analytics, inventory, recommendations</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">AI</span>
+                        <span class="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs font-medium">E-commerce</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Acirfa Section -->
+    <section class="py-24 bg-gradient-to-b from-gray-900 to-black text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 tech-font">Why Choose <span class="text-gold">Acirfa</span></h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    The strategic advantages that set us apart in Africa's technology landscape
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-8 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all">
+                    <div class="text-5xl md:text-6xl font-bold text-gold mb-4 tech-font">1st</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-400 mb-2">First-Mover</div>
+                    <p class="text-gray-300">Leading Africa's AI & EV transformation with innovative solutions</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all">
+                    <div class="text-5xl md:text-6xl font-bold text-gold mb-4 tech-font">3</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-400 mb-2">Global Partners</div>
+                    <p class="text-gray-300">Strategic alliances with AWS, Microsoft, and Google</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all">
+                    <div class="text-5xl md:text-6xl font-bold text-gold mb-4 tech-font">54</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-400 mb-2">African Focus</div>
+                    <p class="text-gray-300">Solutions designed for African contexts and markets</p>
+                </div>
+
+                <div class="text-center p-8 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-all">
+                    <div class="text-5xl md:text-6xl font-bold text-gold mb-4 tech-font">$1B</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-400 mb-2">Ambitious Goal</div>
+                    <p class="text-gray-300">Building Africa's first billion-dollar tech company</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-8 tech-font">About <span class="text-gold">Acirfa Technologies</span></h2>
+                    
+                    <div class="space-y-6 text-lg text-gray-600 leading-relaxed mb-10">
+                        <p>
+                            Acirfa Technologies stands at the forefront of Africa's technological transformation. Our name—a palindrome of <strong class="text-charcoal">"Africa"</strong>—symbolizes our dual approach: leveraging global technology while creating distinctly African solutions.
+                        </p>
+                        
+                        <div class="pl-6 border-l-4 border-gold bg-orange-50 p-6 rounded-r-xl">
+                            <p class="font-semibold text-charcoal mb-2">Our Vision</p>
+                            <p>To become Africa's first billion-dollar technology company by 2030, transforming the continent from a technology consumer to a technology creator and exporter.</p>
+                        </div>
+                        
+                        <div class="pl-6 border-l-4 border-gold bg-orange-50 p-6 rounded-r-xl">
+                            <p class="font-semibold text-charcoal mb-2">Our Mission</p>
+                            <p>To accelerate Africa's technological transformation through strategic partnerships, rapid deployment of AI and EV solutions, and uniquely African innovations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="inline-block px-8 py-4 bg-gradient-to-r from-orange-100 to-amber-100 rounded-2xl border-2 border-gold">
+                        <p class="text-2xl font-bold text-gold italic tech-font">"Technology. Africa's Way."</p>
+                    </div>
+                </div>
+
+                <div class="lg:pl-8">
+                    <div class="bg-gradient-to-br from-gray-900 to-black p-10 rounded-3xl shadow-2xl text-white">
+                        <h3 class="text-2xl font-bold mb-8 tech-font">Strategic Pillars</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 shrink-0 rounded-xl bg-gold/20 flex items-center justify-center text-gold text-xl font-bold">01</div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-2">Business Transformation</h4>
+                                    <p class="text-gray-400 text-sm">Helping organizations leverage AI and EV technologies for competitive advantage</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 shrink-0 rounded-xl bg-gold/20 flex items-center justify-center text-gold text-xl font-bold">02</div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-2">Capacity Building</h4>
+                                    <p class="text-gray-400 text-sm">Training the next generation of African tech leaders and innovators</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 shrink-0 rounded-xl bg-gold/20 flex items-center justify-center text-gold text-xl font-bold">03</div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-2">Innovation & Development</h4>
+                                    <p class="text-gray-400 text-sm">Creating breakthrough solutions for uniquely African challenges</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 shrink-0 rounded-xl bg-gold/20 flex items-center justify-center text-gold text-xl font-bold">04</div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-2">Ecosystem Development</h4>
+                                    <p class="text-gray-400 text-sm">Building partnerships that amplify impact across the continent</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-gradient-to-r from-orange-500 to-amber-500 text-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 tech-font">Ready to Transform Your Business?</h2>
+            <p class="text-xl mb-10 text-white/90">
+                Join Africa's technology revolution. Explore our comprehensive suite of technology solutions.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
+                <a href="/cdn-cgi/l/email-protection#a1c0c8e1c0c2c8d3c7c0d5c4c2c98fc2cecc" class="px-6 py-5 bg-white text-orange-600 rounded-xl text-base font-bold hover:bg-gray-100 transition-all shadow-xl">
+                    🧠 AI Solutions
+                </a>
+                <a href="/cdn-cgi/l/email-protection#ceabb88eafada7bca8afbaabada6e0ada1a3" class="px-6 py-5 bg-black/20 backdrop-blur-sm text-white border-2 border-white rounded-xl text-base font-bold hover:bg-black/30 transition-all">
+                    ⚡ EV Services
+                </a>
+                <a href="/cdn-cgi/l/email-protection#deadbbbdabacb7aaa79ebfbdb7acb8bfaabbbdb6f0bdb1b3" class="px-6 py-5 bg-black/20 backdrop-blur-sm text-white border-2 border-white rounded-xl text-base font-bold hover:bg-black/30 transition-all">
+                    🔒 Cybersecurity
+                </a>
+                <a href="/cdn-cgi/l/email-protection#9bfff2fcf2effaf7dbfaf8f2e9fdfaeffef8f3b5f8f4f6" class="px-6 py-5 bg-black/20 backdrop-blur-sm text-white border-2 border-white rounded-xl text-base font-bold hover:bg-black/30 transition-all">
+                    💎 Digital Assets
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6 tech-font">Get In <span class="text-gold">Touch</span></h2>
+                <p class="text-xl text-gray-600">Let's discuss how we can help transform your organization</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-10">
+                <!-- Contact Info -->
+                <div class="lg:col-span-1 space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                        <div class="text-3xl mb-3">📧</div>
+                        <h3 class="font-bold text-lg mb-2">Email Us</h3>
+                        <div class="space-y-2 text-sm text-gray-600">
+                            <p><strong>General:</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="147d7a727b5475777d6672756071777c3a777b79">info@acirfatech.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                        <div class="text-3xl mb-3">📍</div>
+                        <h3 class="font-bold text-lg mb-2">Location</h3>
+                        <p class="text-gray-600">Accra, Ghana</p>
+                        <p class="text-sm text-gray-500 mt-2">Serving all 54 African countries</p>
+                    </div>
+
+                    <!--<div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                        <div class="text-3xl mb-3">🌐</div>
+                        <h3 class="font-bold text-lg mb-2">Follow Us</h3>
+                        <div class="flex gap-3 mt-4">
+                            <a href="#" class="w-10 h-10 rounded-lg bg-gray-100 hover:bg-gold hover:text-white flex items-center justify-center transition-all">
+                                <span class="text-lg">in</span>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-lg bg-gray-100 hover:bg-gold hover:text-white flex items-center justify-center transition-all">
+                                <span class="text-lg">𝕏</span>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-lg bg-gray-100 hover:bg-gold hover:text-white flex items-center justify-center transition-all">
+                                <span class="text-lg">📷</span>
+                            </a>
+                        </div>
+                    </div>-->
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:col-span-2">
+                    <form action="https://api.web3forms.com/submit" method="POST" class="bg-white p-10 rounded-2xl shadow-xl border border-gray-100" id="contactForm">
+                        <!-- Replace YOUR_ACCESS_KEY with your actual key from web3forms.com -->
+                        <input type="hidden" name="access_key" value="f4dc404c-8563-42f2-bd4b-5fdd1d5f7c25">
+                        
+                        <!-- Redirect to thank you page after submission (optional) -->
+                        <input type="hidden" name="redirect" value="https://acirfatech.com/thank-you.html">
+                        
+                        <!-- Form fields -->
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-gray-700">Name *</label>
+                                <input type="text" name="name" required class="w-full p-4 border-2 border-gray-200 rounded-xl focus:border-gold outline-none transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-gray-700">Email *</label>
+                                <input type="email" name="email" required class="w-full p-4 border-2 border-gray-200 rounded-xl focus:border-gold outline-none transition-colors">
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-gray-700">Phone</label>
+                                <input type="tel" name="phone" class="w-full p-4 border-2 border-gray-200 rounded-xl focus:border-gold outline-none transition-colors">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2 text-gray-700">Interest *</label>
+                                <select name="interest" required class="w-full p-4 border-2 border-gray-200 rounded-xl focus:border-gold outline-none transition-colors">
+                                    <option value="">Select an option</option>
+                                    <option>AI Solutions</option>
+                                    <option>EV Services</option>
+                                    <option>Cybersecurity</option>
+                                    <option>Digital Asset Management</option>
+                                    <option>Partnership</option>
+                                    <option>Investment</option>
+                                    <option>Careers</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2 text-gray-700">Message *</label>
+                            <textarea name="message" required rows="5" class="w-full p-4 border-2 border-gray-200 rounded-xl focus:border-gold outline-none transition-colors resize-none"></textarea>
+                        </div>
+
+                        <!-- Honeypot spam protection -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <button type="submit" class="w-full py-5 bg-gold text-white font-bold rounded-xl hover:bg-orange-600 transition-all shadow-lg hover:shadow-xl text-lg">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-900 to-black py-16 text-gray-400 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 flex items-center justify-center border-2 border-gold rounded-lg bg-gold/10">
+                            <span class="text-lg font-bold text-gold"><img src="logo.png"/></span>
+                        </div>
+                        <span class="text-white font-bold text-xl tech-font">Acirfa <span class="text-gold">Tech</span></span>
+                    </div>
+                    <p class="text-sm leading-relaxed mb-4">Leading Africa's technological transformation through AI, EV, cybersecurity, and digital asset management solutions.</p>
+                    <p class="text-xs text-gray-500 italic">"Technology. Africa's Way."</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-lg">Quick Links</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#home" class="hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors">AI Solutions</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors">EV Infrastructure</a></li>
+                        <li><a href="#about" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-bold mb-4 text-lg">Services</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="hover:text-gold transition-colors cursor-pointer">AI Development</li>
+                        <li class="hover:text-gold transition-colors cursor-pointer">Data Analytics</li>
+                        <li class="hover:text-gold transition-colors cursor-pointer">Machine Learning</li>
+                        <li class="hover:text-gold transition-colors cursor-pointer">EV Infrastructure</li>
+                        <li class="hover:text-gold transition-colors cursor-pointer">Cybersecurity Solutions</li>
+                        <li class="hover:text-gold transition-colors cursor-pointer">Digital Asset Management</li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <!--<div>
+                    <h4 class="text-white font-bold mb-4 text-lg">Stay Updated</h4>
+                    <p class="text-sm mb-4">Subscribe to our newsletter for the latest updates</p>
+                    <form class="space-y-3">
+                        <input type="email" placeholder="Your email" class="w-full p-3 bg-white/5 border border-white/10 rounded-lg text-white placeholder-gray-500 focus:border-gold outline-none text-sm">
+                        <button type="submit" class="w-full py-3 bg-gold text-white font-bold rounded-lg hover:bg-orange-600 transition-all text-sm">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>-->
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+                <p>&copy; 2025 Acirfa Technologies. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-gold transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-gold transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-gold transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button onclick="scrollToTop()" id="scrollTopBtn" class="fixed bottom-8 right-8 w-12 h-12 bg-gold text-white rounded-full shadow-lg hover:bg-orange-600 transition-all opacity-0 pointer-events-none flex items-center justify-center">
+        <span class="text-xl">↑</span>
+    </button>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.querySelector('.mobile-menu');
+            menu.classList.toggle('active');
+        }
+
+        // Scroll to Top
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // S
