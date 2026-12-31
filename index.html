@@ -12,214 +12,146 @@
 <meta name="theme-color" content="#14110e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="header" data-header>
-  <div class="wrap header-row">
-    <a class="brand" href="index.html" aria-label="Acirfa Technologies home"><img src="logo.png" alt="" width="40" height="40"><span>Acirfa<small>Technologies</small></span></a>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a href="#services">Services</a><a href="#sectors">Sectors</a><a href="#approach">Approach</a><a href="#about">About</a>
-      <a class="btn btn-primary" href="#contact">Start a project</a>
-    </nav>
-    <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" data-menu><span></span><span></span><span class="sr">Menu</span></button>
-  </div>
+<header class="wrap header">
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="36" height="36">Acirfa</a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a><a href="#sectors">Sectors</a><a href="#approach">Approach</a><a href="#about">About</a>
+    <a class="btn btn-primary" href="#contact">Start a project</a>
+  </nav>
 </header>
 
 <main id="main">
-  <section class="hero">
-    <img class="hero-img" src="https://images.unsplash.com/photo-1770723965127-fbf75d66a0d8?auto=format&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1770723965127-fbf75d66a0d8?auto=format&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1770723965127-fbf75d66a0d8?auto=format&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1770723965127-fbf75d66a0d8?auto=format&amp;q=75&amp;w=1600 1600w, https://images.unsplash.com/photo-1770723965127-fbf75d66a0d8?auto=format&amp;q=75&amp;w=2200 2200w" sizes="100vw" alt="Earth seen from space" fetchpriority="high" style="object-position:50% 45%">
-    <div class="wrap hero-content">
-      <p class="hero-kicker">Accra, Ghana · Working across Africa</p>
-      <h1>Technology,<br><em>Africa’s way.</em></h1>
-      <p class="hero-lead">We build artificial intelligence, electric mobility and secure digital infrastructure for the continent’s businesses, governments and communities.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#contact">Start a project <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-        <a class="btn btn-ghost" href="#services">See what we do</a>
-      </div>
+  <section class="wrap hero">
+    <h1>Technology,<br><em>Africa’s way.</em></h1>
+    <p>Artificial intelligence, electric mobility and secure digital infrastructure for the continent’s businesses, governments and communities.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#contact">Start a project</a>
+      <a class="btn btn-ghost" href="#services">See what we do</a>
     </div>
-    <div class="wrap">
-      <ul class="hero-index">
-        <li><a href="#ai">Artificial Intelligence <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
-        <li><a href="#ev">Electric Vehicles <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
-        <li><a href="#security">Cybersecurity <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
-        <li><a href="#assets">Digital Assets <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
-      </ul>
-    </div>
+    <div class="globe"><img src="assets/img/earth.jpg" alt="Earth from space with Africa at its centre" width="2000" height="1333" fetchpriority="high"></div>
   </section>
 
-  <section class="section name">
-    <div class="wrap">
-      <div class="mirror reveal" role="img" aria-label="Africa spelled backwards is Acirfa">
-        <span>Africa</span><span class="mirror-rev">Acirfa</span>
-      </div>
-      <div class="name-copy reveal">
-        <h2>Our name is Africa, read backwards.</h2>
-        <p>It is how we approach the work: start with the best global technology, then turn it around until it fits African realities. The goal is a continent that creates and exports technology, not only consumes it.</p>
-      </div>
-    </div>
+  <section class="wrap statement">
+    <p>Acirfa is <em>Africa read backwards</em>. We take the best global technology and turn it around until it fits African realities.</p>
   </section>
 
-  <section class="section services" id="services">
-    <div class="wrap">
-      <div class="head reveal">
-        <h2>Four divisions, one standard.</h2>
-        <p>We build on global platforms and design for the problems that are specific to this continent.</p>
-      </div>
-      <article class="service reveal" id="ai">
-        <figure class="service-media"><img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800" srcset="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=480 600w, https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800 1000w, https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1280 1600w, https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1760 2200w" sizes="(min-width: 900px) 52vw, 100vw" alt="Source code on a screen" loading="lazy"></figure>
-        <div class="service-body">
+  <section class="wrap block" id="services">
+    <h2>Four divisions, one standard.</h2>
+    <div class="cards">
+      <article class="card wide" id="ai">
+        <img src="assets/img/code.jpg" alt="Source code on a screen" width="1100" height="733" loading="lazy">
+        <div class="card-body">
           <h3>Artificial Intelligence</h3>
-          <p>Practical AI that changes how African businesses work, built on good data and backed by people who know how to run it.</p>
+          <p>Practical AI built on good data and backed by people who know how to run it.</p>
           <ul><li>AI solutions development</li><li>Data services and analytics</li><li>Machine learning models</li><li>AI training and consulting</li></ul>
-          <a class="link" href="mailto:ai@acirfatech.com">Talk to the AI team <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <a href="mailto:ai@acirfatech.com">ai@acirfatech.com</a>
         </div>
       </article>
-      <article class="service reveal" id="ev">
-        <figure class="service-media"><img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800" srcset="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=480 600w, https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800 1000w, https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1280 1600w, https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1760 2200w" sizes="(min-width: 900px) 52vw, 100vw" alt="Charging connector plugged into an electric car" loading="lazy"></figure>
-        <div class="service-body">
+      <article class="card " id="ev">
+        <img src="assets/img/ev.jpg" alt="Charging connector plugged into an electric car" width="1100" height="732" loading="lazy">
+        <div class="card-body">
           <h3>Electric Vehicles</h3>
-          <p>The charging, fleet and energy pieces that electric mobility needs before it can work at scale on African roads.</p>
+          <p>The charging, fleet and energy pieces electric mobility needs to work on African roads.</p>
           <ul><li>Charging infrastructure</li><li>Fleet electrification</li><li>EV sales and leasing</li><li>Energy management</li></ul>
-          <a class="link" href="mailto:ev@acirfatech.com">Talk to the EV team <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <a href="mailto:ev@acirfatech.com">ev@acirfatech.com</a>
         </div>
       </article>
-      <article class="service reveal" id="security">
-        <figure class="service-media"><img src="https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800" srcset="https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=480 600w, https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800 1000w, https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1280 1600w, https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1760 2200w" sizes="(min-width: 900px) 52vw, 100vw" alt="Rows of network equipment in a server room" loading="lazy"></figure>
-        <div class="service-body">
+      <article class="card " id="security">
+        <img src="assets/img/server.jpg" alt="Network equipment in a server room" width="1100" height="733" loading="lazy">
+        <div class="card-body">
           <h3>Cybersecurity</h3>
-          <p>Enterprise-grade protection for the systems African organisations depend on, from testing to response and compliance.</p>
-          <ul><li>Threat detection and response</li><li>Security audits and testing</li><li>Compliance and risk management</li><li>Security training and awareness</li></ul>
-          <a class="link" href="mailto:security@acirfatech.com">Talk to the security team <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <p>Enterprise-grade protection for the systems African organisations depend on.</p>
+          <ul><li>Threat detection and response</li><li>Security audits and testing</li><li>Compliance and risk</li><li>Security training</li></ul>
+          <a href="mailto:security@acirfatech.com">security@acirfatech.com</a>
         </div>
       </article>
-      <article class="service reveal" id="assets">
-        <figure class="service-media"><img src="https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800" srcset="https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=480 600w, https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=800 1000w, https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1280 1600w, https://images.unsplash.com/photo-1574717025058-2f8737d2e2b7?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1760 2200w" sizes="(min-width: 900px) 52vw, 100vw" alt="A video editing timeline on a screen" loading="lazy"></figure>
-        <div class="service-body">
+      <article class="card wide" id="assets">
+        <img src="assets/img/media.jpg" alt="A video editing timeline" width="1100" height="1650" loading="lazy">
+        <div class="card-body">
           <h3>Digital Asset Management</h3>
-          <p>Store, organise and distribute your content at scale, with rights and workflow handled properly.</p>
-          <ul><li>Content management systems</li><li>Media library solutions</li><li>Workflow automation</li><li>Digital rights management</li></ul>
-          <a class="link" href="mailto:digital@acirfatech.com">Talk to the digital team <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <p>Store, organise and distribute content at scale, with rights and workflow handled.</p>
+          <ul><li>Content management</li><li>Media libraries</li><li>Workflow automation</li><li>Digital rights</li></ul>
+          <a href="mailto:digital@acirfatech.com">digital@acirfatech.com</a>
         </div>
       </article>
     </div>
   </section>
 
-  <section class="section sectors" id="sectors">
-    <div class="wrap">
-      <div class="head reveal">
-        <h2>Where we put it to work.</h2>
-        <p>Six sectors that drive Africa’s economy.</p>
-      </div>
-      <div class="tiles">
-        <article class="tile wide reveal">
-          <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=620" srcset="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=372 600w, https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=620 1000w, https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=992 1600w, https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1364 2200w" sizes="(min-width: 900px) 60vw, 100vw" alt="Rows of crops in a field" loading="lazy">
-          <div class="tile-text"><span>AI · IoT</span><h3>Agriculture</h3><p>Precision farming, crop prediction, supply chain optimisation</p></div>
-        </article>
-        <article class="tile  reveal">
-          <img src="https://images.unsplash.com/photo-1763070282903-cbe9922ab7ab?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=1150" srcset="https://images.unsplash.com/photo-1763070282903-cbe9922ab7ab?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=690 600w, https://images.unsplash.com/photo-1763070282903-cbe9922ab7ab?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=1150 1000w, https://images.unsplash.com/photo-1763070282903-cbe9922ab7ab?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1840 1600w, https://images.unsplash.com/photo-1763070282903-cbe9922ab7ab?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=2530 2200w" sizes="(min-width: 900px) 60vw, 100vw" alt="A stethoscope" loading="lazy">
-          <div class="tile-text"><span>AI · Health tech</span><h3>Healthcare</h3><p>Diagnostics, telemedicine, medical supply distribution</p></div>
-        </article>
-        <article class="tile  reveal">
-          <img src="https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=1150" srcset="https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=690 600w, https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=1150 1000w, https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1840 1600w, https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=2530 2200w" sizes="(min-width: 900px) 60vw, 100vw" alt="A hand holding a phone for a mobile payment" loading="lazy">
-          <div class="tile-text"><span>AI · ML</span><h3>Financial services</h3><p>Credit scoring, fraud detection, mobile money analytics</p></div>
-        </article>
-        <article class="tile wide reveal">
-          <img src="https://images.unsplash.com/photo-1742476126735-cba186771cf2?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=620" srcset="https://images.unsplash.com/photo-1742476126735-cba186771cf2?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=372 600w, https://images.unsplash.com/photo-1742476126735-cba186771cf2?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=620 1000w, https://images.unsplash.com/photo-1742476126735-cba186771cf2?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=992 1600w, https://images.unsplash.com/photo-1742476126735-cba186771cf2?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1364 2200w" sizes="(min-width: 900px) 60vw, 100vw" alt="Independence Square in Accra with Ghanaian flags" loading="lazy">
-          <div class="tile-text"><span>AI · Gov tech</span><h3>Public sector</h3><p>Digitisation, service delivery, data analytics</p></div>
-        </article>
-        <article class="tile wide reveal">
-          <img src="https://images.unsplash.com/photo-1738507869660-b44ea20ab037?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=620" srcset="https://images.unsplash.com/photo-1738507869660-b44ea20ab037?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=372 600w, https://images.unsplash.com/photo-1738507869660-b44ea20ab037?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=620 1000w, https://images.unsplash.com/photo-1738507869660-b44ea20ab037?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=992 1600w, https://images.unsplash.com/photo-1738507869660-b44ea20ab037?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1364 2200w" sizes="(min-width: 900px) 60vw, 100vw" alt="Trucks travelling along a highway" loading="lazy">
-          <div class="tile-text"><span>EV · Mobility</span><h3>Transportation</h3><p>Fleet management, logistics, EV infrastructure</p></div>
-        </article>
-        <article class="tile  reveal">
-          <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=1150" srcset="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=690 600w, https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=1150 1000w, https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1840 1600w, https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=2530 2200w" sizes="(min-width: 900px) 60vw, 100vw" alt="Fresh produce stacked on market stalls" loading="lazy">
-          <div class="tile-text"><span>AI · E-commerce</span><h3>Retail and commerce</h3><p>Customer analytics, inventory, recommendations</p></div>
-        </article>
-      </div>
+  <section class="wrap block" id="sectors">
+    <h2>Where we put it to work.</h2>
+    <div class="photos">
+      <img src="assets/img/crops.jpg" alt="Rows of crops in a field" width="1100" height="824" loading="lazy">
+      <img src="assets/img/trucks.jpg" alt="Trucks on a highway" width="1100" height="619" loading="lazy">
+    </div>
+    <div class="rows">
+      <div class="row"><h3>Agriculture</h3><p>Precision farming, crop prediction, supply chain optimisation</p><span>AI, IoT</span></div>
+      <div class="row"><h3>Financial services</h3><p>Credit scoring, fraud detection, mobile money analytics</p><span>AI, ML</span></div>
+      <div class="row"><h3>Healthcare</h3><p>Diagnostics, telemedicine, medical supply distribution</p><span>AI, health tech</span></div>
+      <div class="row"><h3>Public sector</h3><p>Digitisation, service delivery, data analytics</p><span>AI, gov tech</span></div>
+      <div class="row"><h3>Transportation</h3><p>Fleet management, logistics, EV infrastructure</p><span>EV, mobility</span></div>
+      <div class="row"><h3>Retail and commerce</h3><p>Customer analytics, inventory, recommendations</p><span>AI, e-commerce</span></div>
     </div>
   </section>
 
-  <section class="section approach" id="approach">
-    <div class="wrap">
-      <div class="head reveal">
+  <section class="approach" id="approach">
+    <div class="wrap approach-grid">
+      <div>
         <h2>How we work.</h2>
-        <p>Strategic partnerships with global technology leaders, combined with deep knowledge of African markets.</p>
+        <p>We build on platforms from AWS, Microsoft and Google, and shape every solution around the continent’s own challenges. The measure is real impact for businesses, communities and economies.</p>
       </div>
-      <div class="principles">
-        <div class="reveal"><h3>Rapid scale</h3><p>We use world-class platforms from AWS, Microsoft and Google to grow quickly across African markets.</p></div>
-        <div class="reveal"><h3>African innovation</h3><p>Solutions shaped around the continent’s own challenges, contexts and opportunities.</p></div>
-        <div class="reveal"><h3>Real impact</h3><p>Measurable results for businesses, communities and economies.</p></div>
-      </div>
-      <div class="pillars">
-        <figure class="reveal"><img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=900" srcset="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&amp;q=75&amp;w=600&amp;fit=crop&amp;h=540 600w, https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&amp;q=75&amp;w=1000&amp;fit=crop&amp;h=900 1000w, https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&amp;q=75&amp;w=1600&amp;fit=crop&amp;h=1440 1600w, https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&amp;q=75&amp;w=2200&amp;fit=crop&amp;h=1980 2200w" sizes="(min-width: 900px) 50vw, 100vw" alt="An empty boardroom ready for a meeting" loading="lazy"></figure>
-        <dl class="reveal">
-          <div><dt>Business transformation</dt><dd>Helping organisations use AI and EV technology for competitive advantage.</dd></div>
-          <div><dt>Capacity building</dt><dd>Training the next generation of African technology leaders and innovators.</dd></div>
-          <div><dt>Innovation and development</dt><dd>Creating breakthrough solutions for uniquely African challenges.</dd></div>
-          <div><dt>Ecosystem development</dt><dd>Building partnerships that multiply impact across the continent.</dd></div>
-        </dl>
-      </div>
+      <dl>
+        <div><dt>Business transformation</dt><dd>Helping organisations use AI and EV technology for competitive advantage.</dd></div>
+        <div><dt>Capacity building</dt><dd>Training the next generation of African technology leaders and innovators.</dd></div>
+        <div><dt>Innovation</dt><dd>Creating breakthrough solutions for uniquely African challenges.</dd></div>
+        <div><dt>Ecosystem</dt><dd>Building partnerships that multiply impact across the continent.</dd></div>
+      </dl>
     </div>
   </section>
 
   <section class="vision" id="about">
-    <img class="vision-img" src="https://images.unsplash.com/photo-1759448540391-fef2fa3bb158?auto=format&amp;q=75&amp;w=1000" srcset="https://images.unsplash.com/photo-1759448540391-fef2fa3bb158?auto=format&amp;q=75&amp;w=600 600w, https://images.unsplash.com/photo-1759448540391-fef2fa3bb158?auto=format&amp;q=75&amp;w=1000 1000w, https://images.unsplash.com/photo-1759448540391-fef2fa3bb158?auto=format&amp;q=75&amp;w=1600 1600w, https://images.unsplash.com/photo-1759448540391-fef2fa3bb158?auto=format&amp;q=75&amp;w=2200 2200w" sizes="100vw" alt="Kwame Nkrumah Memorial Park in Accra" loading="lazy" style="object-position:50% 40%">
-    <div class="wrap vision-content reveal">
+    <img src="assets/img/accra.jpg" alt="Kwame Nkrumah Memorial Park in Accra" width="2000" height="2667" loading="lazy">
+    <div class="wrap">
       <h2>Africa’s first billion-dollar technology company, by 2030.</h2>
-      <div class="vision-cols">
-        <div><h3>Our vision</h3><p>To move the continent from technology consumer to technology creator and exporter.</p></div>
-        <div><h3>Our mission</h3><p>To accelerate Africa’s technological transformation through strategic partnerships, rapid deployment of AI and EV solutions, and uniquely African innovation.</p></div>
-      </div>
+      <p>Our mission is to accelerate Africa’s technological transformation through strategic partnerships, rapid deployment of AI and EV solutions, and uniquely African innovation, moving the continent from technology consumer to creator and exporter.</p>
     </div>
   </section>
 
-  <section class="section contact" id="contact">
-    <div class="wrap contact-grid">
-      <div class="contact-info reveal">
-        <h2>Let’s talk about what you’re building.</h2>
-        <p>Tell us where you are and where you want to be. We reply within 24 hours.</p>
-        <dl>
-          <div><dt>Email</dt><dd><a href="mailto:info@acirfatech.com">info@acirfatech.com</a></dd></div>
-          <div><dt>Office</dt><dd>Accra, Ghana</dd></div>
-          <div><dt>Coverage</dt><dd>All 54 African countries</dd></div>
-        </dl>
-      </div>
-      <form class="form reveal" action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+  <section class="wrap contact" id="contact">
+    <div class="contact-info">
+      <h2>Tell us what you’re building.</h2>
+      <p>We reply within 24 hours.</p>
+      <a href="mailto:info@acirfatech.com">info@acirfatech.com</a>
+      <p>Accra, Ghana<br>Serving all 54 African countries</p>
+    </div>
+    <form action="https://api.web3forms.com/submit" method="POST" id="contactForm">
         <input type="hidden" name="access_key" value="f4dc404c-8563-42f2-bd4b-5fdd1d5f7c25">
         <input type="hidden" name="redirect" value="https://acirfatech.com/thank-you.html">
         <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label>Name<input type="text" name="name" autocomplete="name" required></label>
-        <label>Email<input type="email" name="email" autocomplete="email" required></label>
-        <label><span>Phone <i>optional</i></span><input type="tel" name="phone" autocomplete="tel"></label>
-        <label>Interest
-          <select name="interest" required>
-            <option value="">Select an option</option>
-            <option>AI Solutions</option><option>EV Services</option><option>Cybersecurity</option><option>Digital Asset Management</option><option>Partnership</option><option>Investment</option><option>Careers</option><option>Other</option>
-          </select>
-        </label>
-        <label class="full">Message<textarea name="message" rows="5" required></textarea></label>
-        <button class="btn btn-primary full" type="submit">Send message <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
-      </form>
-    </div>
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+      <label>Interest<select name="interest" required><option value="">Select an option</option><option>AI Solutions</option><option>EV Services</option><option>Cybersecurity</option><option>Digital Asset Management</option><option>Partnership</option><option>Investment</option><option>Careers</option><option>Other</option></select></label>
+      <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="btn btn-primary full" type="submit">Send message</button>
+    </form>
   </section>
 </main>
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div><a class="brand" href="index.html" aria-label="Acirfa Technologies home"><img src="logo.png" alt="" width="40" height="40"><span>Acirfa<small>Technologies</small></span></a><p>Artificial intelligence, electric mobility, cybersecurity and digital asset management for Africa.</p></div>
-      <nav aria-label="Services"><h2>Services</h2><a href="#ai">Artificial Intelligence</a><a href="#ev">Electric Vehicles</a><a href="#security">Cybersecurity</a><a href="#assets">Digital Asset Management</a></nav>
-      <nav aria-label="Company"><h2>Company</h2><a href="#about">About</a><a href="#approach">Approach</a><a href="#sectors">Sectors</a><a href="#contact">Contact</a></nav>
-    </div>
-    <div class="footer-base"><p>© <span data-year>2026</span> Acirfa Technologies. All rights reserved.</p><p>Technology. Africa’s way.</p></div>
+    <span>© <span data-year>2026</span> Acirfa Technologies. All rights reserved.</span><span>Technology. Africa’s way.</span>
   </div>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top" data-top>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+</button>
 <script src="assets/site.js"></script>
 </body>
 </html>
