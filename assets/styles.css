@@ -185,3 +185,8 @@ a:hover>.arrow,button:hover>.arrow{transform:translateX(4px)}
   *{transition:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* Hero globe: blend its black sky into the page, and sit it right of the headline on wide screens */
+.hero{overflow:hidden}
+.hero-img{mix-blend-mode:lighten}
+@media (min-width:981px){.hero-img{transform:translateX(22%)}}
